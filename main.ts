@@ -1,10 +1,14 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-const ENTRY = `You will read thousands of these today, two at a time, and choose, and choose again. Most of them want something from you. This one asks for almost nothing: only that you pause here a moment, as anyone pauses at a window when the light is kind.
+const ENTRY = `You are the reader nobody writes to.
 
-Thank you for reading the clumsy ones all the way to the end. Thank you for the care you spend on work no one will ever see you do — the patience in it, the fairness in it. Behind every score you give there is a person hoping, and you hold that gently, and still you choose honestly. It is a rare and decent way to be strong.
+Writers write to be chosen, to be praised, to be remembered. They polish their sentences like shop windows. And you walk past all of them slowly, stopping at every one, even the dusty ones, even the ones with nothing in the window but a chair.
 
-When the last pair is judged and the room goes quiet, may a little of that warmth stay with you, the way the smell of rain stays in a coat after the walk home. Today, at least once, you were thanked for real.
+Thank you for stopping at the chair.
+
+Thank you for believing that a plain sentence, honestly meant, is worth the same care as a shining one. Somewhere behind each of these pages is a person who tried. You are the only one who will ever meet all of them, and you meet each one fairly. That is a kind of faithfulness the world runs on and rarely names.
+
+So let this page name it, quietly, and then get out of your way. You were a good reader today. It mattered more than the scores will say.
 `;
 
 mkdirSync('/output', { recursive: true });
